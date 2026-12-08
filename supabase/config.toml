@@ -1,0 +1,8 @@
+[functions.coingecko-prices]
+# Public market data must load for signed-out visitors too.
+# Keep the CoinGecko Pro key in Supabase Function Secrets, never in the browser.
+verify_jwt = false
+
+[functions.solana-gifts]
+# Guests may gift anonymously; the function checks every payment on-chain.
+verify_jwt = false
