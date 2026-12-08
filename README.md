@@ -42,10 +42,10 @@ Static `index.html`, Supabase (auth, database, storage, Edge Functions), Solana 
 7. To test, use Devnet SOL from https://faucet.solana.com and Devnet USDC from https://faucet.circle.com.
 
 ## Screenshots
-![Wishlist](docs/wishlist.png)
-![Token search with risk label](docs/search.png)
-![Sending a gift](docs/gift.png)
-![Verified gift history](docs/history.png)
+![Wishlist](docs/wishlist.png.png)
+![Token search with risk label](docs/search.png.png)
+![Sending a gift](docs/gift.png.png)
+![Verified gift history](docs/history.png.png)
 
 ## Built from 1 December
 The whole project was built from 1 December 2026.
