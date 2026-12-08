@@ -3,7 +3,7 @@
 Wish for a Solana token in dollars, share one link, and receive SOL or USDC gifts checked on-chain. Built for the Long Tail hackathon (Consumer Apps track). **Devnet only, test tokens.**
 
 - Live demo: https://solar-cyan-narwhal-55.hostingersite.com/
-- Demo video: TODO
+- Demo video: https://youtu.be/dTpWU2-VoKo
 
 ## How CoinGecko API is used
 - Searches Solana tokens when you make a wish
