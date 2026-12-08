@@ -1,0 +1,6 @@
+.env
+.env.*
+!.env.example
+*.zip
+.DS_Store
+supabase/.temp/
